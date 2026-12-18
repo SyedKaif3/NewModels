@@ -700,9 +700,18 @@ function initThemeToggle() {
   if (!btn) return;
   btn.addEventListener("click", () => {
     const next = root.getAttribute("data-theme") === "dark" ? "light" : "dark";
-    root.setAttribute("data-theme", next);
-    localStorage.setItem("uncensored_theme", next);
-    btn.textContent = next === "dark" ? "Light" : "Dark";
+    const applyTheme = () => {
+      root.setAttribute("data-theme", next);
+      localStorage.setItem("uncensored_theme", next);
+      btn.textContent = next === "dark" ? "Light" : "Dark";
+    };
+
+    const reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (!reduceMotion && typeof document.startViewTransition === "function") {
+      document.startViewTransition(applyTheme);
+    } else {
+      applyTheme();
+    }
   });
 }
 
