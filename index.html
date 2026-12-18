@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Uncensored Index — 33 Open Models &amp; Viral Tools</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body id="top">
+  <div class="texture-layer" aria-hidden="true"></div>
+
+  <!-- @NINJA____1 Follow Unlock Dialog -->
+  <dialog id="follow-gate" class="gate-dialog" closedby="any" aria-labelledby="gate-title">
+    <div class="gate-card">
+      <div class="gate-head">
+        <img src="pfp.jpg" alt="NINJA (@NINJA____1)" class="gate-avatar">
+        <div>
+          <span class="mono gate-kicker">CURATED BY @NINJA____1</span>
+          <h1 id="gate-title">Unlock all 33 models &amp; tools</h1>
+        </div>
+      </div>
+
+      <p class="gate-copy">
+        You're previewing 4 picks. Follow <strong>@NINJA____1</strong> on X to unlock all 29 remaining uncensored models, VRAM tiers &amp; viral repos.
+      </p>
+
+      <div class="gate-steps">
+        <div class="gate-step">
+          <span class="mono step-num">01</span>
+          <span>Follow <strong>@NINJA____1</strong> on X</span>
+          <a id="gate-follow-btn" href="https://x.com/intent/follow?screen_name=NINJA____1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">
+            Follow @NINJA____1 ↗
+          </a>
+        </div>
+
+        <div class="gate-step">
+          <span class="mono step-num">02</span>
+          <span>Unlock all 33 models &amp; tools</span>
+          <button type="button" id="gate-unlock-btn" class="btn btn-unlock" disabled>
+            Unlock Index →
+          </button>
+        </div>
+      </div>
+
+      <div class="gate-foot-row">
+        <p id="gate-status" class="gate-status mono">Click Step 01 first to activate Step 02.</p>
+        <button type="button" id="gate-preview-btn" class="text-btn mono">Preview 4 free</button>
+      </div>
+    </div>
+  </dialog>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="brand">
+        <img src="pfp.jpg" alt="NINJA" class="brand-avatar">
+        <div>
+          <strong>UNCENSORED INDEX</strong>
+          <span class="mono">33 verified models &amp; viral repos</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <button type="button" id="saved-filter-btn" class="btn btn-outline mono" aria-pressed="false">Saved (<span id="saved-count">0</span>)</button>
+        <button type="button" id="density-toggle" class="btn btn-outline mono" aria-pressed="false">Compact</button>
+        <button type="button" id="theme-toggle" class="btn btn-outline mono" aria-label="Toggle color theme">Light</button>
+        <a href="https://x.com/NINJA____1" target="_blank" rel="noopener noreferrer" class="btn btn-primary">@NINJA____1 ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Compact Index Header -->
+    <section class="intro-band">
+      <div class="intro-main">
+        <span class="mono eybrow">UPDATED DEC 2026 · HUGGING FACE + GITHUB</span>
+        <h1>Uncensored Models &amp; Local Apps</h1>
+        <p>
+          Hardware-sorted directory of open-weight, abliterated, and local uncensored releases. Filter by VRAM, copy repo IDs in one click, or bookmark tools for your stack.
+        </p>
+        <div class="intro-actions">
+          <button type="button" id="random-pick-btn" class="btn btn-amber">Random Pick</button>
+          <button type="button" id="jump-viral-btn" class="btn btn-outline">Show Viral Picks (15)</button>
+          <a id="share-stack-btn" href="https://x.com/intent/tweet?text=Exploring%2033%20uncensored%20AI%20models%20%26%20local%20tools%20curated%20by%20%40NINJA____1" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Share Stack on X ↗</a>
+        </div>
+      </div>
+
+      <div class="summary-grid" aria-label="Directory summary">
+        <div class="stat-box">
+          <span class="mono stat-val">20</span>
+          <span class="stat-lbl">Hugging Face Models</span>
+        </div>
+        <div class="stat-box">
+          <span class="mono stat-val">13</span>
+          <span class="stat-lbl">GitHub Apps &amp; Tools</span>
+        </div>
+        <div class="stat-box">
+          <span class="mono stat-val">14.5M</span>
+          <span class="stat-lbl">Top Model Downloads</span>
+        </div>
+        <div class="stat-box">
+          <span class="mono stat-val">5.6 GB</span>
+          <span class="stat-lbl">Smallest Q4 Fit</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hardware & Goal Matchmaker Algorithm -->
+    <section class="matcher-panel" aria-label="Hardware matchmaker">
+      <div class="matcher-head">
+        <div>
+          <span class="mono eybrow">HARDWARE MATCH ALGORITHM</span>
+          <h2>What runs best on your setup?</h2>
+        </div>
+        <span id="match-summary" class="mono match-summary">Select your GPU/RAM + goal to score all 33 tools</span>
+      </div>
+
+      <div class="matcher-grid">
+        <div class="matcher-group">
+          <span class="mono matcher-label">1. YOUR MACHINE</span>
+          <div class="matcher-pills" data-group="vram">
+            <button type="button" class="m-pill is-active" data-val="any">Any</button>
+            <button type="button" class="m-pill" data-val="8gb">8GB / Laptop</button>
+            <button type="button" class="m-pill" data-val="12gb">12–16GB GPU</button>
+            <button type="button" class="m-pill" data-val="24gb">24GB / 32GB Mac</button>
+            <button type="button" class="m-pill" data-val="64gb">64GB+ Heavy</button>
+          </div>
+        </div>
+
+        <div class="matcher-group">
+          <span class="mono matcher-label">2. YOUR GOAL</span>
+          <div class="matcher-pills" data-group="goal">
+            <button type="button" class="m-pill is-active" data-val="any">Any</button>
+            <button type="button" class="m-pill" data-val="chat">Uncensored Chat</button>
+            <button type="button" class="m-pill" data-val="coding">Coding Agent</button>
+            <button type="button" class="m-pill" data-val="vision">Vision / Image</button>
+            <button type="button" class="m-pill" data-val="abliterate">Remove Refusals / Apps</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Teaser Unlock Banner (Visible until @NINJA____1 follow unlocked) -->
+    <div id="unlock-banner" class="unlock-banner" hidden>
+      <div>
+        <strong class="mono">4 OF 33 UNLOCKED</strong>
+        <p>Follow <strong>@NINJA____1</strong> on X to unlock the remaining 29 uncensored models, VRAM specs &amp; viral repos.</p>
+      </div>
+      <button type="button" id="banner-unlock-btn" class="btn btn-amber">Follow &amp; Unlock All 33 →</button>
+    </div>
+
+    <!-- Controls Bar -->
+    <section class="controls-bar" aria-label="Filter and search controls">
+      <div class="tab-row" role="tablist" aria-label="Source filter">
+        <button type="button" class="tab-btn is-active" data-source="all" role="tab" aria-selected="true">All <span class="mono">33</span></button>
+        <button type="button" class="tab-btn" data-source="hf" role="tab" aria-selected="false">Hugging Face <span class="mono">20</span></button>
+        <button type="button" class="tab-btn" data-source="gh" role="tab" aria-selected="false">GitHub Tools <span class="mono">13</span></button>
+      </div>
+
+      <div class="filter-row">
+        <input id="search-input" type="search" placeholder="Search model, repo, VRAM, license..." aria-label="Search models and tools">
+        <select id="hardware-filter" aria-label="Filter by capability or hardware">
+          <option value="all">All Hardware &amp; Types</option>
+          <option value="viral">Viral Picks (@NINJA____1)</option>
+          <option value="low">Fits Small GPU / 12GB / Mobile</option>
+          <option value="mid">24GB GPU / 32GB Mac</option>
+          <option value="heavy">Large Machine (67–84GB+)</option>
+          <option value="vision">Vision / Multimodal</option>
+          <option value="open">Apache 2.0 / MIT Only</option>
+        </select>
+        <select id="sort-select" aria-label="Sort entries">
+          <option value="rank">Sort: Top Downloads / Views</option>
+          <option value="name">Sort: Name (A–Z)</option>
+        </select>
+      </div>
+
+      <!-- Quick-Filter Action Buttons -->
+      <div class="quick-pills" role="group" aria-label="Quick filters">
+        <button type="button" class="q-pill is-active" data-hw="all">All</button>
+        <button type="button" class="q-pill" data-hw="viral">Viral on X</button>
+        <button type="button" class="q-pill" data-hw="low">&lt;= 12GB / Mobile</button>
+        <button type="button" class="q-pill" data-hw="mid">24GB GPU / 32GB Mac</button>
+        <button type="button" class="q-pill" data-hw="vision">Vision / Image</button>
+        <button type="button" class="q-pill" data-hw="open">Apache / MIT</button>
+      </div>
+    </section>
+
+    <!-- Results Count -->
+    <div class="results-meta">
+      <span id="results-count" class="mono">Showing 33 of 33 entries</span>
+      <button type="button" id="reset-filters" class="text-btn mono">Reset all filters</button>
+    </div>
+
+    <!-- Directory Grid -->
+    <section id="directory-grid" class="directory-grid" aria-live="polite"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span class="mono">Curated by @NINJA____1 · Verify licenses before commercial use.</span>
+      <a href="https://x.com/NINJA____1" target="_blank" rel="noopener noreferrer" class="mono">Follow @NINJA____1 on X ↗</a>
+    </div>
+  </footer>
+
+  <button type="button" id="back-to-top" class="top-btn mono" aria-label="Scroll back to top">Top ↑</button>
+  <div id="toast" class="toast mono" role="status" aria-live="polite"></div>
+  <script src="app.js" defer></script>
+</body>
+</html>
